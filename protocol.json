@@ -1,0 +1,22 @@
+{
+  "scratch": {
+    "grain": {
+      "steps": 6000,
+      "batch": 128
+    },
+    "field": {
+      "steps": 54000,
+      "batch": 8
+    }
+  },
+  "ft": {
+    "grain": {
+      "steps": 375,
+      "batch": 128
+    },
+    "field": {
+      "steps": 6000,
+      "batch": 8
+    }
+  }
+}
